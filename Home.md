@@ -10,7 +10,7 @@ Javascripts [_**prototype**_](https://github.com/Incrementis/Javascript-prototyp
 
 There exists also immutable(unchangeable) data.
 
-🔖 The difference, very simply put, seems to lie in memory allocation.
+🔖 The difference, very simply put, seems to lies in memory allocation.
 
 Here follows an purely made up example of an immutable variable:
 
