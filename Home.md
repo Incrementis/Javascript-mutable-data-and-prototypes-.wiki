@@ -35,17 +35,12 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/blob/master/wiki_images/Figure1.gif)
 
-*
-*
-*
+* The black boxes represent states.
+* The black spiral arrows represent transition.
+* If a black arrow is left clicked then the next state would be reached or an error message would be shown.
+* The error would only pop up if a state could not be reached from the current state. 
+* "_Interface_" area would show the clicked transition if a state was successfully reached.
 
 To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 
 The "**PaintNet**" folder contains **.pdn** files which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
-
-
-### Short Concept Idea
-In this section follows now a short explanation of the concept which was used in the code implementation.
-
-
-STILL IN WORK!!!
