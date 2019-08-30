@@ -26,8 +26,16 @@ x = 4;
 **Citate:**
 "...Mutable is a type of variable that can be changed. In JavaScript, only objects and arrays are mutable, not [primitive](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki) values..."<sup>1</sup>
 
-```Personal Note:
-I couldn't find a way to check the memory address of a js variable and my research lead me to believe that it ain`t easy to do :weary:!```
+
+Personal Note :weary:!:
+```
+I couldn't find a way to check the memory address of a js variable 
+and my research lead me to believe that it ain`t easy to do 
+```
+
+The reason for the caution of using mutable data, e.g. defining an array in a prototype, is that the same data will be shared in all instances.
+
+An example follows:  
 
 STILL IN WORK!
 
