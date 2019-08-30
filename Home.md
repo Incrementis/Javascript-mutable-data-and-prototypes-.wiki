@@ -33,7 +33,7 @@ I couldn't find a way to check the memory address of a js variable
 and my research lead me to believe that it ain`t easy to do 
 ```
 
-The reason for the caution of using mutable data, e.g. defining an array in a prototype, is that the same data will be shared in all instances.
+The reason for the caution of using mutable data in prototype (e.g. defining an array in a prototype) is that the same data will be shared in all instances.
 
 An example follows:  
 
