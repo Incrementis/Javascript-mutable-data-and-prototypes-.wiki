@@ -10,7 +10,7 @@ Javascripts [_**prototype**_](https://github.com/Incrementis/Javascript-prototyp
 
 There exists also immutable(unchangeable) data.
 
-The difference very simply put seems to lie in memory allocation.
+🔖 The difference very simply put seems to lie in memory allocation.
 
 Here follows an purely made up example of an immutable variable:
 
@@ -21,20 +21,29 @@ var x = 5;
 // Variable x changed its memory ID to 666
 x = 4;
 ```
-Interpreting the listing above a mutable vaiable would have a fixed memory ID while an immutable has not.
+🔖 Interpreting the listing above a mutable vaiable would have a fixed memory ID while an immutable has not.
 
-"...Mutable is a type of variable that can be changed. In JavaScript, only objects and arrays are mutable, not primitive values..."<sup>1</sup>
-
-
-It seems to check the memory allocation when used javascript variables is not as easy as in other programming languages.
+**Citate:**
+"...Mutable is a type of variable that can be changed. In JavaScript, only objects and arrays are mutable, not [primitive](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki) values..."<sup>1</sup>
 
 
-
+(I couldn't find a way to check the memory address of a js variable and my research lead me to believe that it ain`t easy to do :weary:!)
 
 
 ## Content
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
 
- 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-mutable-data-and-prototypes-/blob/master/wiki_images/Figure1.gif)
+
+*
+*
+*
+
+To use the project just download the files and execute "**index.html**". Note that all files(folders "**wiki_images**" and "**PaintNET**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+
+The "**PaintNet**" folder contains **.pdn** files which can be opened and altered with [PaintNET](https://paint-net.en.softonic.com/) for simple picture editing.
+
+
 ### Short Concept Idea
 In this section follows now a short explanation of the concept which was used in the code implementation.
 
