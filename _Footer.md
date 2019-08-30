@@ -4,4 +4,4 @@ This knowledge was gained:
 
 Sources:
 
-* 
+* Superscript 1 - 
