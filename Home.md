@@ -83,7 +83,7 @@ console.log(myCar.Models);
 // Outputs: ["R2D2"]
 console.log(myVaccum.Models);
 ```
-This could be achieved by declaring the array _**Models**_ directly in the class/function _**Machine**_, like the variable _**this.type**_.
+This could be achieved by declaring the array _**Models**_ directly in the class/function _**Machine**_, like the variable _**this.type**_, instead of declaring it in _**prototype**_.
 
 ## Content
 The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
