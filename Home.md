@@ -23,6 +23,15 @@ x = 4;
 ```
 🔖 Interpreting the listing above a mutable vaiable would have a fixed memory ID while an immutable has not.
 
+Here follows an purely made up example of a mutable variable:
+```javascript
+// Array x has the memory ID 42 
+var x = [33,44]; 
+
+// Array x still has memory ID 42
+x.push(55);
+```
+
 **Citate:**
 "...Mutable is a type of variable that can be changed. In JavaScript, only objects and arrays are mutable, not [primitive](https://github.com/Incrementis/Javascript-object-and-primitive-strings-/wiki) values..."<sup>1</sup>
 
@@ -36,6 +45,8 @@ and my research lead me to believe that it ain`t easy to do
 The reason for the caution of using mutable data in prototype (e.g. defining an array in a prototype) is that the same data will be shared in all instances.
 
 An example follows:  
+
+
 
 STILL IN WORK!
 
