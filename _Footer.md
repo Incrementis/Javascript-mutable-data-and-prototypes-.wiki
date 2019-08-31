@@ -2,7 +2,7 @@ This knowledge was gained:
 
 * Effective JavaScript "68 Specific Ways to Harness the Power of JavaScript" by David Herman
 
-* Superscript 1 - [ Mutable](https://developer.mozilla.org/en-US/docs/Glossary/Mutable) by by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)
+* Superscript 1 - [ Mutable](https://developer.mozilla.org/en-US/docs/Glossary/Mutable) by [MDN](https://developer.mozilla.org/en-US/docs/MDN/about)
 
 Sources:
 
