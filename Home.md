@@ -45,11 +45,45 @@ and my research lead me to believe that it ain`t easy to do
 The reason for the caution of using mutable data in prototype (e.g. defining an array in a prototype) is that the same data will be shared in all instances.
 
 An example follows:  
+```javascript
+function Machine(type)
+{
+    this.type = type;
+}
+
+Machine.prototype = 
+{
+    Models: [],
+    addModel: function(model)
+    {
+        this.Models.push(model)
+    }
+}
 
 
+myCar       = new Machine("van");
+myVaccum    = new Machine("robot");
 
-STILL IN WORK!
+myCar.addModel("Hot-Wheels t1000");
+myVaccum.addModel("R2D2");
 
+// Outputs: ["Hot-Wheels t1000", "R2D2"]
+console.log(myCar.Models);
+
+// Outputs: ["Hot-Wheels t1000", "R2D2"]
+console.log(myVaccum.Models);
+```
+Writing _**addModel**_ in _**prototype**_ will result in storing all models in one array, which is here not desired.
+The desired output would be:
+
+```javascript
+// Outputs: ["Hot-Wheels t1000"]
+console.log(myCar.Models);
+
+// Outputs: ["R2D2"]
+console.log(myVaccum.Models);
+```
+This could be achieved by declaring the array _**Models**_ directly in the class/function _**Machine**_, like the variable _**this.type**_.
 
 ## Content
 The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
