@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-storing-private-data-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-different-use-of-OR-/wiki)
 ***
 
 Javascripts [_**prototype**_](https://github.com/Incrementis/Javascript-prototype-and-instance-/wiki) has its [benefit](https://github.com/Incrementis/Javascript-methods-on-prototypes-/wiki)s, but the use of [mutable](https://developer.mozilla.org/en-US/docs/Glossary/Mutable) data within _**prototype**_ should be done with caution.  
