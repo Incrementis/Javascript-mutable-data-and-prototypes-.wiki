@@ -21,7 +21,7 @@ var x = 5;
 // Variable x changed its memory ID to 666
 x = 4;
 ```
-🔖 Interpreting the listing above a mutable vaiable would have a fixed memory ID while an immutable has not.
+🔖 Interpreting the listing above, a mutable vaiable would have a fixed memory ID while an immutable has not.
 
 Here follows an purely made up example of a mutable variable:
 ```javascript
