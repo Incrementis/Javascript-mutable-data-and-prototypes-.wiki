@@ -12,7 +12,7 @@ There exists also immutable(unchangeable) data.
 
 🔖 The difference, very simply put, seems to lies in memory allocation.
 
-Here follows an purely made up example of an immutable variable:
+Here follows a purely made up example of an immutable variable:
 
 ```javascript
 // Variable x has the memory ID 42 
